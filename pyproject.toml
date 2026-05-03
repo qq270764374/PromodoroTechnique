@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "pomodoro-timer"
+version = "0.1.0"
+description = "Cross-platform Pomodoro Technique timer with system tray and desktop notifications"
+requires-python = ">=3.10"
+dependencies = [
+    "pystray>=0.19.0",
+    "pillow>=10.0.0",
+    "plyer>=2.1.0",
+]
+
+[project.scripts]
+pomodoro = "pomodoro.__main__:main"
